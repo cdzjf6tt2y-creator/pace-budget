@@ -1,0 +1,24 @@
+{
+  "name": "Pace — Personal Budget",
+  "short_name": "Pace",
+  "description": "Personal spending, budgets and income.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102729",
+  "theme_color": "#075844",
+  "icons": [
+    {
+      "src": "./pace-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./pace-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
