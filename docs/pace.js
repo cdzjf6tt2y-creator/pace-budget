@@ -13126,8 +13126,16 @@
   ];
   var House = createLucideIcon("house", __iconNode25);
 
-  // node_modules/lucide-react/dist/esm/icons/landmark.mjs
+  // node_modules/lucide-react/dist/esm/icons/image.mjs
   var __iconNode26 = [
+    ["rect", { width: "18", height: "18", x: "3", y: "3", rx: "2", ry: "2", key: "1m3agn" }],
+    ["circle", { cx: "9", cy: "9", r: "2", key: "af1f0g" }],
+    ["path", { d: "m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21", key: "1xmnt7" }]
+  ];
+  var Image = createLucideIcon("image", __iconNode26);
+
+  // node_modules/lucide-react/dist/esm/icons/landmark.mjs
+  var __iconNode27 = [
     ["path", { d: "M10 18v-7", key: "wt116b" }],
     [
       "path",
@@ -13141,10 +13149,10 @@
     ["path", { d: "M3 22h18", key: "8prr45" }],
     ["path", { d: "M6 18v-7", key: "1ivflk" }]
   ];
-  var Landmark = createLucideIcon("landmark", __iconNode26);
+  var Landmark = createLucideIcon("landmark", __iconNode27);
 
   // node_modules/lucide-react/dist/esm/icons/layers.mjs
-  var __iconNode27 = [
+  var __iconNode28 = [
     [
       "path",
       {
@@ -13167,27 +13175,27 @@
       }
     ]
   ];
-  var Layers = createLucideIcon("layers", __iconNode27);
+  var Layers = createLucideIcon("layers", __iconNode28);
 
   // node_modules/lucide-react/dist/esm/icons/layout-dashboard.mjs
-  var __iconNode28 = [
+  var __iconNode29 = [
     ["rect", { width: "7", height: "9", x: "3", y: "3", rx: "1", key: "10lvy0" }],
     ["rect", { width: "7", height: "5", x: "14", y: "3", rx: "1", key: "16une8" }],
     ["rect", { width: "7", height: "9", x: "14", y: "12", rx: "1", key: "1hutg5" }],
     ["rect", { width: "7", height: "5", x: "3", y: "16", rx: "1", key: "ldoo1y" }]
   ];
-  var LayoutDashboard = createLucideIcon("layout-dashboard", __iconNode28);
+  var LayoutDashboard = createLucideIcon("layout-dashboard", __iconNode29);
 
   // node_modules/lucide-react/dist/esm/icons/lock-keyhole.mjs
-  var __iconNode29 = [
+  var __iconNode30 = [
     ["circle", { cx: "12", cy: "16", r: "1", key: "1au0dj" }],
     ["rect", { x: "3", y: "10", width: "18", height: "12", rx: "2", key: "6s8ecr" }],
     ["path", { d: "M7 10V7a5 5 0 0 1 10 0v3", key: "1pqi11" }]
   ];
-  var LockKeyhole = createLucideIcon("lock-keyhole", __iconNode29);
+  var LockKeyhole = createLucideIcon("lock-keyhole", __iconNode30);
 
   // node_modules/lucide-react/dist/esm/icons/moon.mjs
-  var __iconNode30 = [
+  var __iconNode31 = [
     [
       "path",
       {
@@ -13196,10 +13204,10 @@
       }
     ]
   ];
-  var Moon = createLucideIcon("moon", __iconNode30);
+  var Moon = createLucideIcon("moon", __iconNode31);
 
   // node_modules/lucide-react/dist/esm/icons/pencil.mjs
-  var __iconNode31 = [
+  var __iconNode32 = [
     [
       "path",
       {
@@ -13209,10 +13217,10 @@
     ],
     ["path", { d: "m15 5 4 4", key: "1mk7zo" }]
   ];
-  var Pencil = createLucideIcon("pencil", __iconNode31);
+  var Pencil = createLucideIcon("pencil", __iconNode32);
 
   // node_modules/lucide-react/dist/esm/icons/piggy-bank.mjs
-  var __iconNode32 = [
+  var __iconNode33 = [
     [
       "path",
       {
@@ -13223,10 +13231,10 @@
     ["path", { d: "M16 10h.01", key: "1m94wz" }],
     ["path", { d: "M2 8v1a2 2 0 0 0 2 2h1", key: "1env43" }]
   ];
-  var PiggyBank = createLucideIcon("piggy-bank", __iconNode32);
+  var PiggyBank = createLucideIcon("piggy-bank", __iconNode33);
 
   // node_modules/lucide-react/dist/esm/icons/plane.mjs
-  var __iconNode33 = [
+  var __iconNode34 = [
     [
       "path",
       {
@@ -13235,10 +13243,10 @@
       }
     ]
   ];
-  var Plane = createLucideIcon("plane", __iconNode33);
+  var Plane = createLucideIcon("plane", __iconNode34);
 
   // node_modules/lucide-react/dist/esm/icons/play.mjs
-  var __iconNode34 = [
+  var __iconNode35 = [
     [
       "path",
       {
@@ -13247,17 +13255,17 @@
       }
     ]
   ];
-  var Play = createLucideIcon("play", __iconNode34);
+  var Play = createLucideIcon("play", __iconNode35);
 
   // node_modules/lucide-react/dist/esm/icons/plus.mjs
-  var __iconNode35 = [
+  var __iconNode36 = [
     ["path", { d: "M5 12h14", key: "1ays0h" }],
     ["path", { d: "M12 5v14", key: "s699le" }]
   ];
-  var Plus = createLucideIcon("plus", __iconNode35);
+  var Plus = createLucideIcon("plus", __iconNode36);
 
   // node_modules/lucide-react/dist/esm/icons/receipt-text.mjs
-  var __iconNode36 = [
+  var __iconNode37 = [
     ["path", { d: "M13 16H8", key: "wsln4y" }],
     ["path", { d: "M14 8H8", key: "1l3xfs" }],
     ["path", { d: "M16 12H8", key: "1fr5h0" }],
@@ -13269,17 +13277,17 @@
       }
     ]
   ];
-  var ReceiptText = createLucideIcon("receipt-text", __iconNode36);
+  var ReceiptText = createLucideIcon("receipt-text", __iconNode37);
 
   // node_modules/lucide-react/dist/esm/icons/search.mjs
-  var __iconNode37 = [
+  var __iconNode38 = [
     ["path", { d: "m21 21-4.34-4.34", key: "14j7rj" }],
     ["circle", { cx: "11", cy: "11", r: "8", key: "4ej97u" }]
   ];
-  var Search = createLucideIcon("search", __iconNode37);
+  var Search = createLucideIcon("search", __iconNode38);
 
   // node_modules/lucide-react/dist/esm/icons/settings.mjs
-  var __iconNode38 = [
+  var __iconNode39 = [
     [
       "path",
       {
@@ -13289,10 +13297,10 @@
     ],
     ["circle", { cx: "12", cy: "12", r: "3", key: "1v7zrd" }]
   ];
-  var Settings = createLucideIcon("settings", __iconNode38);
+  var Settings = createLucideIcon("settings", __iconNode39);
 
   // node_modules/lucide-react/dist/esm/icons/shield-check.mjs
-  var __iconNode39 = [
+  var __iconNode40 = [
     [
       "path",
       {
@@ -13302,10 +13310,10 @@
     ],
     ["path", { d: "m9 12 2 2 4-4", key: "dzmm74" }]
   ];
-  var ShieldCheck = createLucideIcon("shield-check", __iconNode39);
+  var ShieldCheck = createLucideIcon("shield-check", __iconNode40);
 
   // node_modules/lucide-react/dist/esm/icons/shopping-bag.mjs
-  var __iconNode40 = [
+  var __iconNode41 = [
     ["path", { d: "M16 10a4 4 0 0 1-8 0", key: "1ltviw" }],
     ["path", { d: "M3.103 6.034h17.794", key: "awc11p" }],
     [
@@ -13316,10 +13324,10 @@
       }
     ]
   ];
-  var ShoppingBag = createLucideIcon("shopping-bag", __iconNode40);
+  var ShoppingBag = createLucideIcon("shopping-bag", __iconNode41);
 
   // node_modules/lucide-react/dist/esm/icons/shopping-cart.mjs
-  var __iconNode41 = [
+  var __iconNode42 = [
     ["circle", { cx: "8", cy: "21", r: "1", key: "jimo8o" }],
     ["circle", { cx: "19", cy: "21", r: "1", key: "13723u" }],
     [
@@ -13330,17 +13338,17 @@
       }
     ]
   ];
-  var ShoppingCart = createLucideIcon("shopping-cart", __iconNode41);
+  var ShoppingCart = createLucideIcon("shopping-cart", __iconNode42);
 
   // node_modules/lucide-react/dist/esm/icons/smartphone.mjs
-  var __iconNode42 = [
+  var __iconNode43 = [
     ["rect", { width: "14", height: "20", x: "5", y: "2", rx: "2", ry: "2", key: "1yt0o3" }],
     ["path", { d: "M12 18h.01", key: "mhygvu" }]
   ];
-  var Smartphone = createLucideIcon("smartphone", __iconNode42);
+  var Smartphone = createLucideIcon("smartphone", __iconNode43);
 
   // node_modules/lucide-react/dist/esm/icons/sun.mjs
-  var __iconNode43 = [
+  var __iconNode44 = [
     ["circle", { cx: "12", cy: "12", r: "4", key: "4exip2" }],
     ["path", { d: "M12 2v2", key: "tus03m" }],
     ["path", { d: "M12 20v2", key: "1lh1kg" }],
@@ -13351,35 +13359,35 @@
     ["path", { d: "m6.34 17.66-1.41 1.41", key: "1m8zz5" }],
     ["path", { d: "m19.07 4.93-1.41 1.41", key: "1shlcs" }]
   ];
-  var Sun = createLucideIcon("sun", __iconNode43);
+  var Sun = createLucideIcon("sun", __iconNode44);
 
   // node_modules/lucide-react/dist/esm/icons/trash-2.mjs
-  var __iconNode44 = [
+  var __iconNode45 = [
     ["path", { d: "M10 11v6", key: "nco0om" }],
     ["path", { d: "M14 11v6", key: "outv1u" }],
     ["path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6", key: "miytrc" }],
     ["path", { d: "M3 6h18", key: "d0wm0j" }],
     ["path", { d: "M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2", key: "e791ji" }]
   ];
-  var Trash2 = createLucideIcon("trash-2", __iconNode44);
+  var Trash2 = createLucideIcon("trash-2", __iconNode45);
 
   // node_modules/lucide-react/dist/esm/icons/user-round.mjs
-  var __iconNode45 = [
+  var __iconNode46 = [
     ["circle", { cx: "12", cy: "8", r: "5", key: "1hypcn" }],
     ["path", { d: "M20 21a8 8 0 0 0-16 0", key: "rfgkzh" }]
   ];
-  var UserRound = createLucideIcon("user-round", __iconNode45);
+  var UserRound = createLucideIcon("user-round", __iconNode46);
 
   // node_modules/lucide-react/dist/esm/icons/utensils.mjs
-  var __iconNode46 = [
+  var __iconNode47 = [
     ["path", { d: "M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2", key: "cjf0a3" }],
     ["path", { d: "M7 2v20", key: "1473qp" }],
     ["path", { d: "M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7", key: "j28e5" }]
   ];
-  var Utensils = createLucideIcon("utensils", __iconNode46);
+  var Utensils = createLucideIcon("utensils", __iconNode47);
 
   // node_modules/lucide-react/dist/esm/icons/wallet.mjs
-  var __iconNode47 = [
+  var __iconNode48 = [
     [
       "path",
       {
@@ -13389,17 +13397,17 @@
     ],
     ["path", { d: "M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4", key: "xoc0q4" }]
   ];
-  var Wallet = createLucideIcon("wallet", __iconNode47);
+  var Wallet = createLucideIcon("wallet", __iconNode48);
 
   // node_modules/lucide-react/dist/esm/icons/x.mjs
-  var __iconNode48 = [
+  var __iconNode49 = [
     ["path", { d: "M18 6 6 18", key: "1bl5f8" }],
     ["path", { d: "m6 6 12 12", key: "d8bk6v" }]
   ];
-  var X = createLucideIcon("x", __iconNode48);
+  var X = createLucideIcon("x", __iconNode49);
 
   // node_modules/lucide-react/dist/esm/icons/zap.mjs
-  var __iconNode49 = [
+  var __iconNode50 = [
     [
       "path",
       {
@@ -13408,7 +13416,7 @@
       }
     ]
   ];
-  var Zap = createLucideIcon("zap", __iconNode49);
+  var Zap = createLucideIcon("zap", __iconNode50);
 
   // src/ui.tsx
   var import_react4 = __toESM(require_react(), 1);
@@ -13560,28 +13568,57 @@
   // src/appearance.tsx
   var import_react5 = __toESM(require_react(), 1);
   var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
+  var scenes = [
+    { id: "coast", label: "Coast", src: "./coast.webp" },
+    { id: "aurora", label: "Aurora", src: "./aurora.webp" },
+    { id: "harbour", label: "Harbour", src: "./harbour.webp" },
+    { id: "dunes", label: "Dunes", src: "./dunes.webp" },
+    { id: "alpine", label: "Alpine", src: "./alpine.png" },
+    { id: "night", label: "Midnight", src: "./night.png" }
+  ];
+  var wallKey = (mode) => "pace.wallpaper.v1." + mode;
+  function readScene(mode) {
+    const fallback = mode === "dark" ? scenes[1] : scenes[0];
+    try {
+      const saved = localStorage.getItem(wallKey(mode));
+      return scenes.find((item) => item.id === saved) ?? fallback;
+    } catch {
+      return fallback;
+    }
+  }
+  function readTheme() {
+    try {
+      const value = localStorage.getItem("pace.theme.v1");
+      if (value === "Light" || value === "Dark") return value;
+    } catch {
+    }
+    return "System";
+  }
   function useAppearance() {
-    const [mode, setMode] = (0, import_react5.useState)("System");
-    const [dark, setDark] = (0, import_react5.useState)(false);
+    const [mode, setMode] = (0, import_react5.useState)(readTheme);
+    const [dark, setDark] = (0, import_react5.useState)(() => matchMedia("(prefers-color-scheme: dark)").matches);
+    const [papers, setPapers] = (0, import_react5.useState)(() => ({ light: readScene("light"), dark: readScene("dark") }));
     (0, import_react5.useEffect)(() => {
       const media = window.matchMedia("(prefers-color-scheme: dark)");
-      let saved = "System";
-      try {
-        const value = localStorage.getItem("pace.theme.v1");
-        if (value === "Light" || value === "Dark") saved = value;
-      } catch {
-      }
-      setMode(saved);
-      setDark(media.matches);
       const check = () => setDark(media.matches);
+      const sync = (e) => {
+        if (e.key === "pace.theme.v1") setMode(readTheme());
+        if (e.key === wallKey("light") || e.key === wallKey("dark")) setPapers({ light: readScene("light"), dark: readScene("dark") });
+      };
       media.addEventListener("change", check);
-      return () => media.removeEventListener("change", check);
+      window.addEventListener("storage", sync);
+      return () => {
+        media.removeEventListener("change", check);
+        window.removeEventListener("storage", sync);
+      };
     }, []);
     const isDark = mode === "Dark" || mode === "System" && dark;
+    const active = isDark ? "dark" : "light";
+    const scene = papers[active];
     (0, import_react5.useEffect)(() => {
-      document.documentElement.dataset.theme = isDark ? "dark" : "light";
-      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#101c20" : "#f5f7f7");
-    }, [isDark]);
+      document.documentElement.dataset.theme = active;
+      document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark ? "#0b151a" : "#f5f7f7");
+    }, [active, isDark]);
     function change2(value) {
       setMode(value);
       try {
@@ -13589,18 +13626,52 @@
       } catch {
       }
     }
-    return { mode, isDark, change: change2 };
+    function selectScene(choice) {
+      setPapers((old) => ({ ...old, [active]: choice }));
+      try {
+        localStorage.setItem(wallKey(active), choice.id);
+      } catch {
+      }
+    }
+    return { mode, isDark, change: change2, scene, selectScene };
+  }
+  function Wallpapers({ theme, preview = false }) {
+    const label2 = theme.isDark ? "Dark mode" : "Light mode";
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("section", { className: "paper-field", "aria-label": label2 + " wallpaper", children: [
+      preview && /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "paper-preview", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("img", { src: theme.scene.src, alt: "" }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { "aria-live": "polite", children: theme.scene.label })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "spread paper-heading", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: preview ? "Choose a scene" : "Wallpaper" }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("small", { children: [
+          theme.isDark ? /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Moon, { size: 14 }) : /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Sun, { size: 14 }),
+          label2
+        ] })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { className: "paper-grid", children: scenes.map((item) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("button", { type: "button", "aria-pressed": item.id === theme.scene.id, onClick: () => theme.selectScene(item), children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("span", { className: "paper-thumb", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("img", { src: item.src, alt: "" }),
+          item.id === theme.scene.id && /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("i", { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Check, { size: 13 }) })
+        ] }),
+        item.label
+      ] }, item.id)) }),
+      preview && /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("p", { className: "help", children: "Pace remembers a separate wallpaper for light and dark mode on this device." })
+    ] });
   }
   function Appearance({ theme }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "field", children: [
-      "Appearance",
-      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { className: "segment appearance", children: ["System", "Light", "Dark"].map((choice, i) => {
-        const Icon2 = [Smartphone, Sun, Moon][i];
-        return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("button", { type: "button", "aria-pressed": theme.mode === choice, onClick: () => theme.change(choice), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Icon2, { size: 16 }),
-          choice
-        ] }, choice);
-      }) })
+    return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)(import_jsx_runtime2.Fragment, { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "field", children: [
+        "Appearance",
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { className: "segment appearance", children: ["System", "Light", "Dark"].map((choice, i) => {
+          const Icon2 = [Smartphone, Sun, Moon][i];
+          return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("button", { type: "button", "aria-pressed": theme.mode === choice, onClick: () => theme.change(choice), children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Icon2, { size: 16 }),
+            choice
+          ] }, choice);
+        }) })
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Wallpapers, { theme })
     ] });
   }
 
@@ -14252,32 +14323,35 @@
     const percent = cap ? spent * 100 / cap : 0;
     return /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("div", { className: "meter", role: "meter", "aria-label": "Budget used", "aria-valuemin": 0, "aria-valuemax": 100, "aria-valuenow": Math.min(100, Math.round(percent)), children: /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("i", { style: { width: Math.min(percent, 100) + "%", background: percent > 100 ? "#d55541" : color } }) });
   }
-  function Summary({ rows, plan, cash, budget, hidden, hide }) {
+  function Summary({ scene, customize, rows, plan, cash, budget, hidden, hide }) {
     const income = sum(rows, "income"), spent = sum(rows), remaining = plan ? plan.total - spent : 0;
     const value = cash(plan ? Math.abs(remaining) : spent);
     return /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("section", { className: "card summary", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("div", { className: "landscape", children: /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "budget-copy", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "left-label", children: [
-          plan ? remaining < 0 ? "Over budget" : "Left to spend" : "Spent this month",
-          /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("button", { className: "eye", title: hidden ? "Show amounts" : "Hide amounts", "aria-label": hidden ? "Show amounts" : "Hide amounts", onClick: hide, children: hidden ? /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(EyeOff, { size: 18 }) : /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Eye, { size: 18 }) })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("div", { className: "balance" + (value.length > 10 ? " compact" : "") + (remaining < 0 ? " negative" : ""), children: value }),
-        plan ? /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "progress-copy", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Meter, { spent, cap: plan.total }),
-          /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "budget-label", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("span", { children: [
-              /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("b", { children: hidden ? "••" : Math.round(100 * spent / plan.total) + "%" }),
-              " of ",
-              cash(plan.total, true),
-              " budget used"
-            ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("button", { title: "Edit budget", className: "eye", "aria-label": "Edit budget", onClick: () => budget(), children: /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Pencil, { size: 15 }) })
+      /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "landscape", "data-scene": scene, children: [
+        /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("button", { className: "wall-edit", "aria-label": "Change wallpaper", title: "Change wallpaper", onClick: customize, children: /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Image, { size: 17 }) }),
+        /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "budget-copy", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "left-label", children: [
+            plan ? remaining < 0 ? "Over budget" : "Left to spend" : "Spent this month",
+            /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("button", { className: "eye", title: hidden ? "Show amounts" : "Hide amounts", "aria-label": hidden ? "Show amounts" : "Hide amounts", onClick: hide, children: hidden ? /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(EyeOff, { size: 18 }) : /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Eye, { size: 18 }) })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("div", { className: "balance" + (value.length > 10 ? " compact" : "") + (remaining < 0 ? " negative" : ""), children: value }),
+          plan ? /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "progress-copy", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Meter, { spent, cap: plan.total }),
+            /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { className: "budget-label", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("span", { children: [
+                /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("b", { children: hidden ? "••" : Math.round(100 * spent / plan.total) + "%" }),
+                " of ",
+                cash(plan.total, true),
+                " budget used"
+              ] }),
+              /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("button", { title: "Edit budget", className: "eye", "aria-label": "Edit budget", onClick: () => budget(), children: /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Pencil, { size: 15 }) })
+            ] })
+          ] }) : /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("button", { className: "light-btn", onClick: () => budget(), children: [
+            /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Plus, { size: 16 }),
+            "Set monthly budget"
           ] })
-        ] }) : /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("button", { className: "light-btn", onClick: () => budget(), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Plus, { size: 16 }),
-          "Set monthly budget"
         ] })
-      ] }) }),
+      ] }),
       /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("div", { className: "stats", children: [{ name: "Income", amount: income, Icon: ArrowDownLeft, cls: "in" }, { name: "Expenses", amount: spent, Icon: ArrowUpRight, cls: "out" }, { name: "Net savings", amount: income - spent, Icon: PiggyBank, cls: "net" }].map(({ name, amount, Icon: Icon2, cls }) => /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("div", { children: [
         /* @__PURE__ */ (0, import_jsx_runtime5.jsxs)("span", { className: "stat-label", children: [
           /* @__PURE__ */ (0, import_jsx_runtime5.jsx)("i", { className: cls, children: /* @__PURE__ */ (0, import_jsx_runtime5.jsx)(Icon2, { size: 16, strokeWidth: 2.25 }) }),
@@ -14589,8 +14663,7 @@
     { name: "Budgets", icon: ChartPie },
     { name: "Insights", icon: ChartNoAxesCombined }
   ];
-  function BudgetApp({ initial, name, date, onLock, extras, onSaved }) {
-    const theme = useAppearance();
+  function BudgetApp({ initial, name, date, onLock, extras, onSaved, theme }) {
     const [ledger2, setActual] = (0, import_react9.useState)(initial);
     const [today, setToday] = (0, import_react9.useState)(date);
     const [month, setMonth] = (0, import_react9.useState)(date.slice(0, 7)), [all, setAll] = (0, import_react9.useState)(false);
@@ -14717,7 +14790,7 @@
       setTimeout(() => URL.revokeObjectURL(a.href), 5e3);
     };
     const hide = () => setHidden(!hidden);
-    const ctx = { month, today, ledger: ledger2, cash, rows, previous, plan, edit, add, budget, list: (c) => change2("Transactions", c), hidden, hide, download };
+    const ctx = { scene: theme.scene.id, customize: () => open("wallpaper"), month, today, ledger: ledger2, cash, rows, previous, plan, edit, add, budget, list: (c) => change2("Transactions", c), hidden, hide, download };
     const actions = { busy: busy2, error, save, close: () => open(null) };
     const defaultDate = month === today.slice(0, 7) || all || duplicate ? today : month + "-01";
     const nav = (mobile = false) => /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("nav", { className: mobile ? "bottom-nav" : "desktop-nav", "aria-label": mobile ? "Mobile navigation" : "Main navigation", children: tabs.map(({ name: t, icon: Icon2 }) => /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("button", { "aria-current": tab === t ? "page" : void 0, onClick: () => change2(t), children: [
@@ -14727,7 +14800,7 @@
     return /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)(import_jsx_runtime6.Fragment, { children: [
       /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("header", { className: "topbar", children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "frame top-inner", children: [
         /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("button", { className: "brand", onClick: () => change2("Overview"), "aria-label": "Pace overview", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("img", { src: "./favicon.svg", alt: "", width: "40", height: "40" }),
+          /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("img", { src: "./pace-180.png", alt: "", width: "40", height: "40" }),
           "Pace"
         ] }),
         nav(),
@@ -14782,6 +14855,10 @@
       } }),
       popup === "entry" && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(EntryForm, { ...{ row, duplicate, ledger: ledger2, actions, preset }, cash: money, date: defaultDate }),
       popup === "budget" && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(BudgetForm, { ledger: ledger2, month, cash: money, plan, actions, focus: popup === "budget" ? focus : void 0 }),
+      popup === "wallpaper" && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Modal, { title: "Wallpaper", small: true, onClose: actions.close, children: /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "stack", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Wallpapers, { theme, preview: true }),
+        /* @__PURE__ */ (0, import_jsx_runtime6.jsx)("button", { type: "button", className: "primary wide", onClick: actions.close, children: "Done" })
+      ] }) }),
       popup === "settings" && /* @__PURE__ */ (0, import_jsx_runtime6.jsx)(Settings2, { extras, theme, ledger: ledger2, actions, download: () => download(ledger2.entries) }),
       popup === "profile" && /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)(Modal, { title: "Your profile", small: true, onClose: actions.close, children: [
         /* @__PURE__ */ (0, import_jsx_runtime6.jsxs)("div", { className: "profile-detail", children: [
@@ -14933,7 +15010,7 @@
     if (phase !== "open") return /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("main", { className: "vault", children: /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("section", { className: "card stack", children: [
       /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "spread", children: [
         /* @__PURE__ */ (0, import_jsx_runtime7.jsxs)("div", { className: "brand", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("img", { src: "./favicon.svg", width: "35", height: "35", alt: "" }),
+          /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("img", { src: "./pace-180.png", width: "35", height: "35", alt: "" }),
           "Pace"
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime7.jsx)("button", { className: "icon-btn", "aria-label": "Change appearance", onClick: () => theme.change(theme.isDark ? "Light" : "Dark"), children: theme.isDark ? /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(Sun, { size: 21 }) : /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(Moon, { size: 21 }) })
@@ -14953,6 +15030,7 @@
       /* @__PURE__ */ (0, import_jsx_runtime7.jsx)(
         BudgetApp,
         {
+          theme,
           onSaved: () => markSaved((v) => v + 1),
           name: "",
           initial: snapshot(),
@@ -15101,6 +15179,7 @@ lucide-react/dist/esm/icons/gift.mjs:
 lucide-react/dist/esm/icons/graduation-cap.mjs:
 lucide-react/dist/esm/icons/heart-pulse.mjs:
 lucide-react/dist/esm/icons/house.mjs:
+lucide-react/dist/esm/icons/image.mjs:
 lucide-react/dist/esm/icons/landmark.mjs:
 lucide-react/dist/esm/icons/layers.mjs:
 lucide-react/dist/esm/icons/layout-dashboard.mjs:
